@@ -1,0 +1,38 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Hugging Face / ML caches
+.cache/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temporary HTML (Pyvis)
+*.log
+*.tmp.html
+
+# Optional: Uncomment the lines below if you don't want to push
+# large generated data/index files to GitHub
+# data/tnau_paddy_schemes.md
+# faiss_tnau_index/

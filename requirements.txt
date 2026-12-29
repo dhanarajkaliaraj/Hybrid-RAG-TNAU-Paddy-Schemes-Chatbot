@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+langchain-neo4j
+langchain-experimental
+faiss-cpu
+neo4j
+rank-bm25
+sentence-transformers
+pyvis
